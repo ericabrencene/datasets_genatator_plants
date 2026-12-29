@@ -1,0 +1,36 @@
+# Отчет по 2 этапу работы с датасетами растений
+
+На графике, показывающем распределение предсказанных и известных транскриптов 
+(без разделения на mrna и lncrna, это ниже), можно заметить несколько видов, для которых 
+известна большая часть транскриптов: 
+
+*это Arabidopsis thaliana (предварительно выбран как модельный организм, известны 100%), 
+Oryza sativa и Zea mays (около трети)*
+
+и чуть больше - для которых известна малая часть транскриптов: 
+
+*Brassica napus, Cicer arientum, Cucumis sativa, Glycine max (сравнительно высокая доля), 
+Jatropha curcas, Malus domestica, Nicotiana tabacum, Ricinus communis, Solanum lycopersicum, 
+Solanum tuberosum, Vitis vinifera* 
+
+Для остальных видов 100% транскриптов предсказаны, но не известны. 
+
+Что касается соотношения mRNA и lncRNA, можно выделить несколько видов, у которых 
+предсказанные lncRNA наблюдается в крайне малом количестве либо их нет: 
+
+*Arbus precatorius, Auxenochlorella protothecoides, Bathycoccus prasinos, Chlamydomonadas reinhardtii, 
+Chlorella variabilis, Coccomyxa subellipsoidea, Fragaria vesca, Micromonas commoda, Micromonas pusilla, 
+Monoraphidium neglectum, Ostreococcus lucimarinus, Ostreococcus tauri* 
+
+Среди представленных организмов нет таких, у которых было бы значимое количество известных lncRNA: 
+из всех упомянутых выше геномов с хорошим уровнем известных транскриптов почти все эти транскрипты - mRNA. 
+Единственное исключение - все еще  Arabidopsis thaliana. 
+
+![Статистика по части 1 (растения)](images/pt2_pic1.png)
+![Статистика по части 1 (растения)](images/pt2_pic2.png)
+![Статистика по части 1 (растения)](images/pt2_pic3.png)
+![Статистика по части 1 (растения)](images/pt2_pic4.png)
+![Статистика по части 1 (растения)](images/pt2_pic5.png)
+![Статистика по части 1 (растения)](images/pt2_pic7.png)
+![Статистика по части 1 (растения)](images/pt2_pic6.png)
+![Статистика по части 1 (растения)](images/pt2_pic8.png)
